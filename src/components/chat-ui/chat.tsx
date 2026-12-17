@@ -25,32 +25,25 @@ interface Message {
 
 const AVAILABLE_MODELS = [
   {
-    name: "1.5 Flash",
-    value: "gemini-1.5-flash",
-    description: "Fast text & image analysis",
+    name: "3.5 Flash Lite",
+    value: "gemini-3.5-flash-lite",
+    description: "Ultra-fast responses for text & images",
     icon: <Sparkles className="h-4 w-4 text-yellow-500" />,
     capabilities: ["text", "image-analysis"]
   },
   {
-    name: "2.0 Flash",
-    value: "gemini-2.0-flash",
-    description: "Next-gen speed & video",
+    name: "3.8 Flash",
+    value: "gemini-3.8-flash",
+    description: "High-speed multimodal & video analysis",
     icon: <Sparkles className="h-4 w-4 text-blue-500" />,
     capabilities: ["text", "image-analysis", "video-analysis"]
   },
   {
-    name: "1.5 Pro",
-    value: "gemini-1.5-flash-latest",
+    name: "4 Hydrogen",
+    value: "gemini-4-hydrogen",
     description: "Advanced reasoning",
     icon: <Sparkles className="h-4 w-4 text-purple-500" />,
     capabilities: ["text", "image-analysis", "audio-analysis"]
-  },
-  {
-    name: "2.5 Pro",
-    value: "gemini-2.5-pro-preview-05-06",
-    description: "Multimodal & image gen",
-    icon: <Sparkles className="h-4 w-4 text-green-500" />,
-    capabilities: ["text", "image-generation", "video-analysis"]
   }
 ];
 

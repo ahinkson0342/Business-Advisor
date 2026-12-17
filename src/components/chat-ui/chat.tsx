@@ -56,7 +56,7 @@ export default function Chat() {
   const endRef = useRef<HTMLDivElement>(null);
 
   // Toolbar state
-  const [model, setModel] = useState("gemini-1.5-flash");
+  const [model, setModel] = useState("gemini-3.5-flash-lite");
   const [file, setFile] = useState<File | null>(null);
   const fileRef = useRef<HTMLInputElement>(null);
 

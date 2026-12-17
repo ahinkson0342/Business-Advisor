@@ -6,28 +6,22 @@ export const runtime = "edge";
 
 const SUPPORTED_MODELS = {
   // Flash Models
-  "gemini-1.5-flash": {
-    name: "Gemini 1.5 Flash",
+  "gemini-3.5-flash-lite": {
+    name: "Gemini 3.5 Flash Lite",
     capabilities: ["text", "image-analysis"],
     endpoint: "generateContent",
     version: "v1beta"
   },
-  "gemini-2.0-flash": {
-    name: "Gemini 2.0 Flash",
+  "gemini-3.8-flash": {
+    name: "Gemini 3.8 Flash",
     capabilities: ["text", "image-analysis", "video-analysis"],
     endpoint: "generateContent",
     version: "v1beta"
   },
   // Pro Models
-  "gemini-1.5-flash-latest": {
-    name: "Gemini 1.5 Pro",
+  "gemini-4-hydrogen": {
+    name: "Gemini 4 Hydrogen",
     capabilities: ["text", "image-analysis", "audio-analysis"],
-    endpoint: "generateContent",
-    version: "v1beta"
-  },
-  "gemini-2.5-pro-preview-05-06": {
-    name: "Gemini 2.5 Pro",
-    capabilities: ["text", "image-generation", "video-analysis"],
     endpoint: "generateContent",
     version: "v1beta"
   }
